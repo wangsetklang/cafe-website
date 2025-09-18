@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สวนของพ่อ cafe' in the garden</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>ยินดีต้อนรับ สวนของพ่อ cafe' in the garden</h1>
+    <h2>เปิด 08:00 - 17:00 โทร: 085-838-0710</h2>
+
+    <table>
+        <tr>
+            <th><a href="project1.html">เมนูกาแฟ</a></th>
+            <th><a href="project2.html">เมนูนม</a></th>
+            <th><a href="project3.html">เมนูผลไม้สด</a></th>
+        </tr>
+    </table>
+
+    <table>    
+        <tr>
+            <th><a href="project4.html">เมนูข้าว</a></th>
+            <th><a href="project5.html">เมนูก๋วยเตี๋ยว</a></th>
+            <th><a href="project6.html">เมนูทานเล่น</a></th>
+        </tr>
+    </table>
+
+    <h2>ติดต่อ <a href="https://www.facebook.com/profile.php?id=100071048081734" target="_blank">Facebook</a></h2>
+
+    <hr>
+    <h2>ลงทะเบียนรับข่าวสาร / โปรโมชั่น</h2>
+    <form action="project1.html" method="POST">
+        <label for="username">Username</label><br>
+        <input type="text" name="username" id="username" style="width: 50%; height: 40px;"><br><br>
+
+        <label for="email">Email</label><br>
+        <input type="email" name="email" id="email" style="width: 50%; height: 40px;"><br><br>
+
+        <button type="submit" name="submitname"
+                style="width: fit-content; padding: 10px 20px;
+                background-color: #1a98ff; border-radius: 5px;
+                color: #ffffff; font-size: 20px;">
+            Register
+        </button>
+    </form>
+<script>
+  function redirectToMenu() {
+
+    const username = document.getElementById('username').value.trim();
+    const email = document.getElementById('email').value.trim();
+    
+    if (!username || !email) {
+      alert("");
+      return;
+    }
+
+
+    window.location.href = "project1.html";
+  }
+</script>
+
+
+</body>
+</html>
+
