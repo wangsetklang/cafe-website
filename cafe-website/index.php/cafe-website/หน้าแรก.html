@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>สวนของพ่อ cafe' in the garden</title>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Kanit', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f3f8f2;
+    }
+
+    .sidebar {
+      height: 100vh;
+      width: 220px;
+      position: fixed;
+      top: 0;
+      left: 0;
+      background-color: #c8e6c9;
+      padding-top: 60px;
+      transition: width 0.3s;
+      overflow-x: hidden;
+    }
+
+    .sidebar a {
+      display: block;
+      padding: 12px 20px;
+      color: #1b5e20;
+      text-decoration: none;
+      font-size: 18px;
+      transition: background-color 0.2s;
+    }
+
+    .sidebar a:hover {
+      background-color: #a5d6a7;
+    }
+
+    .toggle-btn {
+      position: fixed;
+      top: 15px;
+      left: 15px;
+      font-size: 24px;
+      background-color: #4caf50;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      padding: 6px 10px;
+      cursor: pointer;
+      z-index: 1001;
+    }
+
+    .main-content {
+      margin-left: 220px;
+      padding: 20px;
+      transition: margin-left 0.3s;
+    }
+
+    .collapsed {
+      width: 0;
+      padding: 0;
+    }
+
+    .collapsed ~ .main-content {
+      margin-left: 0;
+    }
+
+    .main-content img {
+      width: 100%;
+      max-width: 800px;
+      height: auto;
+      display: block;
+      margin: 0 auto 20px;
+      border-radius: 10px;
+    }
+
+    table {
+      margin: 20px auto;
+      width: 90%;
+      max-width: 600px;
+      border-collapse: separate;
+      border-spacing: 15px 10px;
+    }
+
+    th {
+      background-color: #a5d6a7;
+      padding: 15px;
+      border-radius: 10px;
+      transition: background-color 0.3s;
+      text-align: center;
+    }
+
+    th a {
+      text-decoration: none;
+      color: #1b5e20;
+      font-size: 18px;
+      display: block;
+    }
+
+    th:hover {
+      background-color: #81c784;
+    }
+
+    @media (max-width: 768px) {
+      .sidebar {
+        width: 0;
+        padding: 0;
+      }
+
+      .main-content {
+        margin-left: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <button class="toggle-btn" onclick="toggleSidebar()">☰</button>
+
+<div class="sidebar" id="sidebar">
+  <a href="โปรโมชั้น.html">โปรโมชั่น</a>
+  <a href="แกลลอรี่.html">แกลลอรี่</a>
+  <a href="ติดต่อ.html">ติดต่อเรา</a>
+  <a href="index.html.html">ออกจากระบบ</a>
+
+</div>
+
+
+  <div class="main-content" id="main">
+    <img src="c:\Users\W.Home\Desktop\2.jpg" alt="banner">
+    
+    <h1>ยินดีต้อนรับ สวนของพ่อ cafe' in the garden</h1>
+    <h2>เปิด 08:00 - 17:00 โทร: 085-838-0710</h2>
+
+    <table>
+      <tr>
+        <th><a href="เมนูกาแฟ.html">เมนูกาแฟ</a></th>
+        <th><a href="เมนูนม.html">เมนูนม</a></th>
+        <th><a href="อิตาเลียนโซดา.html">เมนูผลไม้สด</a></th>
+      </tr>
+    </table>
+
+    <table>
+      <tr>
+        <th><a href="เมนูข้าว.html">เมนูข้าว</a></th>
+        <th><a href="เมนูก๋วยเตี๋ยว.html">เมนูก๋วยเตี๋ยว</a></th>
+        <th><a href="เมนูทานเล่น.html">เมนูทานเล่น</a></th>
+      </tr>
+    </table>
+
+
+
+  <div class="container"></div>
+
+  <script>
+    function toggleSidebar() {
+      const sidebar = document.getElementById("sidebar");
+      sidebar.classList.toggle("collapsed");
+    }
+  </script>
+
+    <div class="fb-link">
+  <h2>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3883.8945915769073!2d102.2171657!3d13.231931199999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3104ad8a5c166969%3A0xcb0c2b347e060fa7!2z4Liq4Lin4LiZ4LiC4Lit4LiH4Lie4LmI4LitIENhZsOpIGluIHRoZSBnYXJkZW4!5e0!3m2!1sth!2sth!4v1758329473537!5m2!1sth!2sth" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </a>
+  </h2>
+    <h2>📢 รีวิวร้านของเรา</h2>
+
+    <form action="submit-review.php" method="POST" enctype="multipart/form-data">
+      <label for="name">ชื่อของคุณ:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label>ให้คะแนน:</label>
+      <div class="stars">
+        <input type="radio" id="star5" name="rating" value="5"><label for="star5">★</label>
+        <input type="radio" id="star4" name="rating" value="4"><label for="star4">★</label>
+        <input type="radio" id="star3" name="rating" value="3"><label for="star3">★</label>
+        <input type="radio" id="star2" name="rating" value="2"><label for="star2">★</label>
+        <input type="radio" id="star1" name="rating" value="1"><label for="star1">★</label>
+      </div>
+
+      <label for="review">ข้อความรีวิว:</label>
+      <textarea id="review" name="review" required></textarea>
+
+      <label for="image">แนบรูปรีวิว (ถ้ามี):</label>
+      <input type="file" id="image" name="image" accept="image/*">
+
+      <button type="submit">ส่งรีวิว</button>
+    </form>
+  </div>
+
+      <div class="fb-link">
+  <h2>
+    ติดต่อ 
+    <a href="https://www.facebook.com/profile.php?id=100071048081734" target="_blank" style="color: #1877f2; text-decoration: none;">
+      Facebook
+    </a>
+  </h2>
+</div>
+
+
+</body>
+</html>

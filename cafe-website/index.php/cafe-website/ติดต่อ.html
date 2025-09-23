@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ติดต่อเรา - สวนของพ่อ cafe' in the garden</title>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Kanit', sans-serif;
+      background-color: #f3f8f2;
+      margin: 0;
+      padding: 20px;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      color: #2e7d32;
+      margin-bottom: 30px;
+    }
+
+    form {
+      max-width: 600px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 25px 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 600;
+      font-size: 16px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    textarea {
+      width: 100%;
+      padding: 10px 12px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 16px;
+      box-sizing: border-box;
+      resize: vertical;
+      font-family: 'Kanit', sans-serif;
+    }
+
+    textarea {
+      min-height: 120px;
+    }
+
+    button {
+      background-color: #43a047;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      font-size: 18px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    button:hover {
+      background-color: #388e3c;
+    }
+
+    .contact-info {
+      max-width: 600px;
+      margin: 40px auto 0;
+      background: #e8f5e9;
+      padding: 20px 30px;
+      border-radius: 10px;
+      color: #2e7d32;
+      font-size: 16px;
+    }
+
+    .contact-info p {
+      margin: 8px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>ติดต่อเรา</h1>
+
+  <form id="contactForm" onsubmit="return validateContactForm()">
+    <label for="name">ชื่อ-นามสกุล</label>
+    <input type="text" id="name" name="name" placeholder="กรุณากรอกชื่อของคุณ" required />
+
+    <label for="email">อีเมล</label>
+    <input type="email" id="email" name="email" placeholder="example@example.com" required />
+
+    <label for="message">ข้อความ</label>
+    <textarea id="message" name="message" placeholder="พิมพ์ข้อความของคุณที่นี่..." required></textarea>
+
+    <button type="submit">ส่งข้อความ</button>
+  </form>
+  
+
+  <div class="contact-info">
+    <h2>ข้อมูลติดต่อ</h2>
+    <p>สวนของพ่อ cafe' in the garden</p>
+    <p>ที่อยู่: หมู่ 5 บ้านซับตาหัน ตำบลทับช้าง, อำเภอสอยดาว จังหวัดจันทบุรี 22180</p>
+    <p>โทร: 085-838-0710</p>
+      <div class="fb-link">
+  <h2>
+    ติดต่อ 
+    <a href="https://www.facebook.com/profile.php?id=100071048081734" target="_blank" style="color: #1877f2; text-decoration: none;">
+      Facebook
+    </a>
+  </h2>
+    <h2><a href="หน้าแรก.html">หน้าแรก</a></h2>
+  
+
+</div>
+  </div>
+
+  <script>
+    function validateContactForm() {
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      if (!name || !email || !message) {
+        alert('กรุณากรอกข้อมูลให้ครบถ้วนทุกช่อง');
+        return false;
+      }
+      const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!emailPattern.test(email)) {
+        alert('กรุณากรอกอีเมลให้ถูกต้อง');
+        return false;
+      }
+
+      alert('ขอบคุณที่ติดต่อเรา! เราจะติดต่อกลับโดยเร็วที่สุด');
+      return true;
+    }
+  </script>
+
+</body>
+</html>
